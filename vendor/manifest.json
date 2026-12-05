@@ -2,15 +2,15 @@
   "series": {
     "ch32l10x": {
       "package": "CH32L103EVT.ZIP",
-      "version": "V1.2",
+      "version": "V2.1",
       "page": "https://www.wch.cn/downloads/CH32L103EVT_ZIP.html",
       "page_en": "https://www.wch-ic.com/downloads/CH32L103EVT_ZIP.html",
       "source": {
         "kind": "openwch",
         "repo": "https://github.com/openwch/ch32l103",
-        "commit": "264ec4524fa6735032e0be6cac76b11889b80f23"
+        "commit": "bcef80d0641a48218908bb0a5528c3e1aba546f9"
       },
-      "tag": "wch/ch32l10x/V1.2",
+      "tag": "wch/ch32l10x/V2.1",
       "mirror": [
         {
           "from": "EVT/EXAM/HarmonyOS/LiteOS_m/LiteOS",
@@ -7082,15 +7082,15 @@
     },
     "ch32v20x": {
       "package": "CH32V20xEVT.ZIP",
-      "version": "V2.2",
+      "version": "V2.5",
       "page": "https://www.wch.cn/downloads/CH32V20xEVT_ZIP.html",
       "page_en": "https://www.wch-ic.com/downloads/CH32V20xEVT_ZIP.html",
       "source": {
         "kind": "openwch",
         "repo": "https://github.com/openwch/ch32v20x",
-        "commit": "6209b6e7f910e313eaa93354dc3b29608431f725"
+        "commit": "284c2574e0381b3df424a47a7ad7c22eb6fbc296"
       },
-      "tag": "wch/ch32v20x/V2.2",
+      "tag": "wch/ch32v20x/V2.5",
       "mirror": [
         {
           "from": "EVT/EXAM/HarmonyOS/LiteOS_m/LiteOS",
@@ -14162,15 +14162,15 @@
     },
     "ch32v4x7": {
       "package": "CH32V407EVT.ZIP",
-      "version": "V1.3",
+      "version": "V1.5",
       "page": "https://www.wch.cn/downloads/CH32V407EVT_ZIP.html",
       "page_en": "https://www.wch-ic.com/downloads/CH32V407EVT_ZIP.html",
       "source": {
         "kind": "openwch",
         "repo": "https://github.com/openwch/ch32v407_ch32v467",
-        "commit": "3229683fae6c658ca8efc7e2eaf75beb45ba207c"
+        "commit": "136144c415fffac330bb6c9a256373945e40dbfd"
       },
-      "tag": "wch/ch32v4x7/V1.3",
+      "tag": "wch/ch32v4x7/V1.5",
       "mirror": [
         {
           "from": "EVT/EXAM/CPU/OS/HarmonyOS/LiteOS_m/LiteOS",
@@ -17702,15 +17702,15 @@
     },
     "ch32x035": {
       "package": "CH32X035EVT.ZIP",
-      "version": "V1.7",
+      "version": "V2.2",
       "page": "https://www.wch.cn/downloads/CH32X035EVT_ZIP.html",
       "page_en": "https://www.wch-ic.com/downloads/CH32X035EVT_ZIP.html",
       "source": {
         "kind": "openwch",
         "repo": "https://github.com/openwch/ch32x035",
-        "commit": "62c1e627085be67e245d6121479ac0cf23595d64"
+        "commit": "63c94c32dc28e7c90ec8c02a5f7144279edda0da"
       },
-      "tag": "wch/ch32x035/V1.7",
+      "tag": "wch/ch32x035/V2.2",
       "mirror": [
         {
           "from": "EVT/EXAM/HarmonyOS/LiteOS_m/LiteOS",
@@ -21242,15 +21242,15 @@
     },
     "ch32x3x5": {
       "package": "CH32X315EVT.ZIP",
-      "version": "V1.1",
+      "version": "V1.2",
       "page": "https://www.wch.cn/downloads/CH32X315EVT_ZIP.html",
       "page_en": "https://www.wch-ic.com/downloads/CH32X315EVT_ZIP.html",
       "source": {
         "kind": "openwch",
         "repo": "https://github.com/openwch/ch32x315",
-        "commit": "1b288e0005d75b53efac3a62973f837e85ed1b65"
+        "commit": "9870dc52130e42f017ea33b63eb3119c13ed05eb"
       },
-      "tag": "wch/ch32x3x5/V1.1",
+      "tag": "wch/ch32x3x5/V1.2",
       "mirror": [
         {
           "from": "EVT/EXAM/CPU/OS/LiteOS_m/LiteOS",
@@ -24782,15 +24782,15 @@
     },
     "ch585": {
       "package": "CH585EVT.ZIP",
-      "version": "V1.6",
+      "version": "V1.9",
       "page": "https://www.wch.cn/downloads/CH585EVT_ZIP.html",
       "page_en": "https://www.wch-ic.com/downloads/CH585EVT_ZIP.html",
       "source": {
         "kind": "openwch",
         "repo": "https://github.com/openwch/ch585",
-        "commit": "3ce60157a22b8c2ad54f52bec009211d07fe0cfe"
+        "commit": "bd4cc37d2089bad2ca132a433755ecb0b0d1438e"
       },
-      "tag": "wch/ch585/V1.6",
+      "tag": "wch/ch585/V1.9",
       "mirror": [
         {
           "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m",
@@ -24823,10 +24823,6 @@
           "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m/arch/WCH/Qingke_V3C/gcc/los_context.c"
         },
         {
-          "path": "LiteOS_ch585/kernel/arch/WCH/Qingke_V3C/gcc/los_dispatch.S",
-          "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m/arch/WCH/Qingke_V3C/gcc/los_dispatch.S"
-        },
-        {
           "path": "LiteOS_ch585/kernel/arch/WCH/Qingke_V3C/gcc/los_exc.S",
           "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m/arch/WCH/Qingke_V3C/gcc/los_exc.S"
         },
@@ -24837,14 +24833,6 @@
         {
           "path": "LiteOS_ch585/kernel/arch/WCH/Qingke_V3C/gcc/los_timer.c",
           "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m/arch/WCH/Qingke_V3C/gcc/los_timer.c"
-        },
-        {
-          "path": "LiteOS_ch585/kernel/arch/WCH/Qingke_V3C/gcc/riscv_bits.h",
-          "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m/arch/WCH/Qingke_V3C/gcc/riscv_bits.h"
-        },
-        {
-          "path": "LiteOS_ch585/kernel/arch/WCH/Qingke_V3C/gcc/riscv_encoding.h",
-          "from": "EVT/EXAM/HarmonyOS/kernel_liteos_m/arch/WCH/Qingke_V3C/gcc/riscv_encoding.h"
         },
         {
           "path": "LiteOS_ch585/kernel/arch/include/los_arch.h",
