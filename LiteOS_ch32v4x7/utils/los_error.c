@@ -30,7 +30,6 @@
  */
 
 #include "los_error.h"
-#include "debug.h"
 
 
 LITE_OS_SEC_BSS UserErrFunc      g_userErrFunc;

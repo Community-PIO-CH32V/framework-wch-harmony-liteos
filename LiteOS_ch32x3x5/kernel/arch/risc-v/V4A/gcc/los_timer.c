@@ -38,7 +38,7 @@
 #include "core_riscv.h"
 #include "los_arch_interrupt.h"
 #include "los_arch_timer.h"
-#include "debug.h"
+#include "ch32x3x5.h"
 
 
 #ifdef __cplusplus

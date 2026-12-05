@@ -39,8 +39,6 @@
 #include "los_config.h"
 #include "los_compiler.h"
 #include "stdio.h"
-#include "debug.h"
-
 #ifdef __cplusplus
 #if __cplusplus
 extern "C" {
