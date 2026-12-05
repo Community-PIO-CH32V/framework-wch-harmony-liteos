@@ -56,7 +56,7 @@
 */
 /* Save caller registers */
 .macro SAVE_CONTEXT
-    csrrw sp, CSR_MSCRATCH, sp     /* °ÑÖĞ¶ÏÕ»¸øsp,²¢°ÑÏß³ÌÕ»´æµ½mscratch */
+    csrrw sp, CSR_MSCRATCH, sp     /* æŠŠä¸­æ–­æ ˆç»™sp,å¹¶æŠŠçº¿ç¨‹æ ˆå­˜åˆ°mscratch */
     /* Allocate stack space for context saving */
 #ifndef __riscv_32e
     addi sp, sp, -20*REGBYTES
@@ -120,7 +120,7 @@
     /* De-allocate the stack space */
     addi sp, sp, 14*REGBYTES
 #endif /* __riscv_32e */
-    csrrw sp, CSR_MSCRATCH, sp         /* ÍË³öºó°ÑÏß³ÌÕ»¸øsp,°ÑÖĞ¶ÏÕ»´æÈëmscratch */
+    csrrw sp, CSR_MSCRATCH, sp         /* é€€å‡ºåæŠŠçº¿ç¨‹æ ˆç»™sp,æŠŠä¸­æ–­æ ˆå­˜å…¥mscratch */
 .endm
 
 
@@ -155,7 +155,7 @@ irq_entry:
     /* Critical section with interrupts disabled */
     DISABLE_MIE
 /*************************/
-    /* jal  irq_handler */   /* Ìø×ªµ½ÖĞ¶Ï´¦Àíº¯Êı  */
+    /* jal  irq_handler */   /* è·³è½¬åˆ°ä¸­æ–­å¤„ç†å‡½æ•°  */
 /*************************/
     la t0, g_intCount
     lw t1, 0(t0)

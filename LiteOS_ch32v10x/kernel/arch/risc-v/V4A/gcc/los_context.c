@@ -104,7 +104,7 @@ VOID HalTaskSchedule(VOID)
 
 VOID HalTaskSwitch(VOID)
 {
-    OsSchedTaskSwitch();                  /* 将当前的任务挂起，新任务置成运行 */
+    OsSchedTaskSwitch();                  /* 灏嗗綋鍓嶇殑浠诲姟鎸傝捣锛屾柊浠诲姟缃垚杩愯 */
     /* Set newTask to runTask */
     g_losTask.runTask = g_losTask.newTask;
 }

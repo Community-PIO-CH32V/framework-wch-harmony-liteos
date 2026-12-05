@@ -48,7 +48,7 @@ UINT32 g_intCount = 0;
 // LosExcInfo g_excInfo;
 LITE_OS_SEC_TEXT_INIT VOID HalHwiInit(VOID)
 {
-    PFIC->CFGR=0xFA050003;  /* ¹Ø±ÕÓ²¼þÑ¹Õ»ºÍÇ¶Ì× */
+    PFIC->CFGR=0xFA050003;  /* å…³é—­ç¡¬ä»¶åŽ‹æ ˆå’ŒåµŒå¥— */
 }
 
 /*****************************************************************************
