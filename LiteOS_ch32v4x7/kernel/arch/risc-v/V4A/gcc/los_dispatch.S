@@ -30,7 +30,11 @@
 
 #include "riscv_encoding.h"
 
-//#define ARCH_RISCV_FPU
+/* Save the FPU registers on a task switch whenever the compiler targets the
+ * FPU (-march with "f": __riscv_flen), unless the project sets ARCH_RISCV_FPU. */
+#if defined(__riscv_flen) && !defined(ARCH_RISCV_FPU)
+#define ARCH_RISCV_FPU
+#endif
 //#define ARCH_RISCV_RVV
 
 
