@@ -1,0 +1,46 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Community-PIO-CH32V <noreply@github.com>
+Date: Sun, 13 Dec 2026 21:00:29 +0100
+Subject: [PATCH] Save the FPU registers when the compiler targets the FPU
+
+WCH's port saves f0-f31 on a task switch only with ARCH_RISCV_FPU, which
+los_arch_context.h and los_dispatch.S leave commented out. Built for the
+FPU (-march with "f", e.g. board_build.floating_point = hard), the tasks
+then overwrite each other's floating-point registers: on a CH32V307, three
+float tasks got wrong results (6 of 250 each). Define it from the
+compiler's __riscv_flen instead; a project can still define it itself.
+
+diff --git a/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_arch_context.h b/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_arch_context.h
+index 9b30e95..b1bfc8a 100644
+--- a/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_arch_context.h
++++ b/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_arch_context.h
+@@ -42,7 +42,11 @@ extern "C" {
+ #endif /* __cplusplus */
+ #endif /* __cplusplus */
+ 
+-//#define ARCH_RISCV_FPU
++/* Save the FPU registers on a task switch whenever the compiler targets the
++ * FPU (-march with "f": __riscv_flen), unless the project sets ARCH_RISCV_FPU. */
++#if defined(__riscv_flen) && !defined(ARCH_RISCV_FPU)
++#define ARCH_RISCV_FPU
++#endif
+ 
+ /**
+  * @ingroup los_hw
+diff --git a/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_dispatch.S b/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_dispatch.S
+index 40c9ee6..3e72a3f 100644
+--- a/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_dispatch.S
++++ b/LiteOS_ch32l10x/kernel/arch/risc-v/V4A/gcc/los_dispatch.S
+@@ -30,7 +30,11 @@
+ 
+ #include "riscv_encoding.h"
+ 
+-//#define ARCH_RISCV_FPU
++/* Save the FPU registers on a task switch whenever the compiler targets the
++ * FPU (-march with "f": __riscv_flen), unless the project sets ARCH_RISCV_FPU. */
++#if defined(__riscv_flen) && !defined(ARCH_RISCV_FPU)
++#define ARCH_RISCV_FPU
++#endif
+ 
+ #ifndef __riscv_32e
+ #define portRegNum          30
